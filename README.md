@@ -6,7 +6,7 @@
 
 I build the systems financial crime teams depend on: monitoring rules, entity resolution, blockchain tracing and investigation workflows. I bring 6+ years across banking, AML and software delivery, including TD Bank, KPMG, IBM Promontory and Deutsche Bank, so I know the problem from the inside. I own the architecture, implementation, testing and tradeoffs, and every project documents where it stops.
 
-Senior AML Consultant · TD Bank (contract) · CAMS · PMP · CRISC · English and Spanish
+Anti-Money Laundering Consultant · TD Bank (contract) · CAMS · PMP · CRISC · English and Spanish
 
 **[Portfolio](https://brandoncandela.github.io/)** · **[Technical case studies](https://brandoncandela.github.io/case-studies/)** · [LinkedIn](https://www.linkedin.com/in/brandon-candela/) · [Email](mailto:Brandon.d.candela@gmail.com)
 
